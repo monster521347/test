@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>比賽盤口與水位｜體育快訊</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@700;400&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans TC', Arial, sans-serif;
+            margin: 0;
+            background: #f5f6fa;
+            color: #222;
+        }
+        header {
+            background: #005BAC;
+            color: #fff;
+            padding: 0.5rem 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+        .logo {
+            font-size: 2rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            display: inline-block;
+        }
+        nav {
+            float: right;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 1.5rem;
+            font-weight: 500;
+            font-size: 1.1rem;
+            transition: color 0.2s;
+        }
+        nav a:hover {
+            color: #ffd700;
+        }
+        nav a:hover {
+            color: #ffd700;
+        }
+        h1 {
+            margin-top: 2rem;
+            font-size: 2rem;
+            color: #005BAC;
+        }
+        .rate-section {
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+            padding: 1.5rem 1rem;
+            margin: 2rem 0;
+        }
+        .rate-section h2 {
+            color: #d2691e;
+            margin-top: 0;
+        }
+        .rate-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 1.5rem;
+        }
+        .rate-table th, .rate-table td {
+            padding: 0.7rem 0.5rem;
+            text-align: center;
+        }
+        .rate-table th {
+            background: #e3eafc;
+            color: #005BAC;
+            font-size: 1.1rem;
+        }
+        .rate-table tr:nth-child(even) {
+            background: #f7faff;
+        }
+        .rate-table tr:hover {
+            background: #e0f0ff;
+        }
+        .odds-up {
+            color: #e53935;
+            font-weight: 700;
+        }
+        .odds-down {
+            color: #388e3c;
+            font-weight: 700;
+        }
+        .odds-neutral {
+            color: #222;
+        }
+        @media (max-width: 800px) {
+            nav {
+                float: none;
+                display: block;
+                margin-top: 0.5rem;
+            }
+            .rate-section {
+                padding: 1rem 0.2rem;
+            }
+            .rate-table th, .rate-table td {
+                padding: 0.5rem 0.2rem;
+            }
+        }
+        footer {
+            background: #222;
+            color: #fff;
+            text-align: center;
+            padding: 1.2rem 0 0.7rem 0;
+            font-size: 0.95rem;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <span class="logo">體育快訊</span>
+            <nav>
+                <a href="test.html">首頁</a>
+                <a href="baseball.html">棒球</a>
+                <a href="basketball.html">籃球</a>
+                <a href="football.html">足球</a>
+                <a href="score.html">比分</a>
+                <a href="rate.html" style="color:#ffd700;">即時盤口</a>
+                <a href="live.html">直播</a>
+            </nav>
+            <div style="clear:both"></div>
+        </div>
+    </header>
+    <div class="container">
+        <h1>比賽盤口與水位</h1>
+        <!-- 棒球區段 -->
+        <section class="rate-section">
+            <h2>棒球</h2>
+            <table class="rate-table">
+                <thead>
+                    <tr>
+                        <th>賽事</th>
+                        <th>盤口</th>
+                        <th>主隊水位</th>
+                        <th>客隊水位</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>樂天桃猿 vs 中信兄弟</td>
+                        <td>讓分(-1.5)</td>
+                        <td class="odds-up">1.85</td>
+                        <td class="odds-down">1.65</td>
+                    </tr>
+                    <tr>
+                        <td>統一獅 vs 富邦悍將</td>
+                        <td>大小(8.5)</td>
+                        <td class="odds-neutral">1.90</td>
+                        <td class="odds-neutral">1.90</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <!-- 足球區段 -->
+        <section class="rate-section">
+            <h2>足球</h2>
+            <table class="rate-table">
+                <thead>
+                    <tr>
+                        <th>賽事</th>
+                        <th>盤口</th>
+                        <th>主隊水位</th>
+                        <th>客隊水位</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>曼聯 vs 利物浦</td>
+                        <td>讓球(0)</td>
+                        <td class="odds-down">1.78</td>
+                        <td class="odds-up">2.05</td>
+                    </tr>
+                    <tr>
+                        <td>巴塞隆納 vs 皇家馬德里</td>
+                        <td>大小(2.5)</td>
+                        <td class="odds-neutral">1.95</td>
+                        <td class="odds-neutral">1.95</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <!-- 籃球區段 -->
+        <section class="rate-section">
+            <h2>籃球</h2>
+            <table class="rate-table">
+                <thead>
+                    <tr>
+                        <th>賽事</th>
+                        <th>盤口</th>
+                        <th>主隊水位</th>
+                        <th>客隊水位</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>湖人 vs 勇士</td>
+                        <td>讓分(-4.5)</td>
+                        <td class="odds-up">1.92</td>
+                        <td class="odds-down">1.78</td>
+                    </tr>
+                    <tr>
+                        <td>公牛 vs 塞爾提克</td>
+                        <td>大小(210.5)</td>
+                        <td class="odds-neutral">1.88</td>
+                        <td class="odds-neutral">1.88</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </div>
+    <footer>
+        體育快訊 &copy; 2026 | 聯絡信箱：info@sportsnews.com
+    </footer>
+</body>
+</html>

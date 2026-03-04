@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>棒球新聞｜體育快訊</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@700;400&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans TC', Arial, sans-serif;
+            margin: 0;
+            background: #f5f6fa;
+            color: #222;
+        }
+        header {
+            background: #005BAC;
+            color: #fff;
+            padding: 0.5rem 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+        .logo {
+            font-size: 2rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            display: inline-block;
+        }
+        nav {
+            float: right;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 1.5rem;
+            font-weight: 500;
+            font-size: 1.1rem;
+            transition: color 0.2s;
+        }
+        nav a:hover {
+            color: #ffd700;
+        }
+        h1 {
+            margin-top: 2rem;
+            font-size: 2rem;
+            color: #005BAC;
+        }
+        .news-list {
+            margin: 2rem 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+        .news-card {
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+            flex: 1 1 320px;
+            min-width: 320px;
+            max-width: 400px;
+            padding: 1rem;
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.2s;
+        }
+        .news-card:hover {
+            transform: translateY(-5px) scale(1.03);
+        }
+        .news-card img {
+            width: 100%;
+            border-radius: 8px;
+            margin-bottom: 0.7rem;
+        }
+        .news-card h2 {
+            font-size: 1.2rem;
+            margin: 0.3rem 0 0.5rem 0;
+            color: #005BAC;
+        }
+        .news-card p {
+            font-size: 1rem;
+            color: #444;
+        }
+        .news-card .date {
+            font-size: 0.9rem;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        footer {
+            background: #222;
+            color: #fff;
+            text-align: center;
+            padding: 1.2rem 0 0.7rem 0;
+            font-size: 0.95rem;
+            margin-top: 2rem;
+        }
+        @media (max-width: 800px) {
+            .news-list {
+                flex-direction: column;
+            }
+            nav {
+                float: none;
+                display: block;
+                margin-top: 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <span class="logo">體育快訊</span>
+            <nav>
+                <a href="test.html">首頁</a>
+                <a href="baseball.html" style="color:#ffd700;">棒球</a>
+                <a href="basketball.html">籃球</a>
+                <a href="football.html">足球</a>
+                <a href="score.html">比分</a>
+                <a href="rate.html">即時盤口</a>
+                <a href="live.html">直播</a>
+            </nav>
+            <div style="clear:both"></div>
+        </div>
+    </header>
+    <div class="container">
+        <h1>棒球新聞</h1>
+        <div class="news-list">
+            <div class="news-card">
+                <img src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=600&q=80" alt="棒球新聞1">
+                <div class="date">2026/03/04</div>
+                <h2>中華職棒新秀投手初登板奪勝</h2>
+                <p>中華職棒新賽季開打，某隊新秀投手首度登板即奪勝，展現強大壓制力，成為球迷熱議焦點。</p>
+            </div>
+            <div class="news-card">
+                <img src="https://images.unsplash.com/photo-1505843279827-4b2b0c44a0a4?auto=format&fit=crop&w=600&q=80" alt="棒球新聞2">
+                <div class="date">2026/03/03</div>
+                <h2>經典賽熱戰開打！中華隊首戰大勝</h2>
+                <p>2026年世界棒球經典賽正式開打，中華隊首戰以精彩表現擊敗對手，球迷現場歡聲雷動。</p>
+            </div>
+            <div class="news-card">
+                <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=600&q=80" alt="棒球新聞3">
+                <div class="date">2026/03/02</div>
+                <h2>MLB大谷翔平再轟全壘打</h2>
+                <p>MLB新賽季開打，大谷翔平持續火熱手感，單場再轟全壘打，帶領球隊取得勝利。</p>
+            </div>
+        </div>
+    </div>
+    <footer>
+        體育快訊 &copy; 2026 | 聯絡信箱：info@sportsnews.com
+    </footer>
+</body>
+</html>

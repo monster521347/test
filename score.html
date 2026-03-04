@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>即時比分｜體育快訊</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@700;400&display=swap" rel="stylesheet">
+    <style>
+                .iframe-mask-container {
+                    position: relative;
+                    width: 100%;
+                    max-width: 700px;
+                    margin: 0 auto 2rem auto;
+                    height: 370px;
+                    overflow: hidden;
+                    border-radius: 10px;
+                    box-shadow: 0 4px 24px rgba(0,0,0,0.13);
+                    background: #fff;
+                }
+                .iframe-mask-container iframe {
+                    position: absolute;
+                    left: 50%;
+                    top: 0;
+                    transform: translateX(-50%);
+                    width: 1200px;
+                    min-width: 800px;
+                    height: 600px;
+                    border: none;
+                }
+        body {
+            font-family: 'Noto Sans TC', Arial, sans-serif;
+            margin: 0;
+            background: #f5f6fa;
+            color: #222;
+        }
+        header {
+            background: #005BAC;
+            color: #fff;
+            padding: 0.5rem 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+        .logo {
+            font-size: 2rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            display: inline-block;
+        }
+        nav {
+            float: right;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 1.5rem;
+            font-weight: 500;
+            font-size: 1.1rem;
+            transition: color 0.2s;
+        }
+        nav a:hover {
+            color: #ffd700;
+        }
+        h1 {
+            margin-top: 2rem;
+            font-size: 2rem;
+            color: #005BAC;
+        }
+        .scoreboard {
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+            padding: 1.5rem 1rem;
+            margin: 2rem 0;
+        }
+        .score-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .score-table th, .score-table td {
+            padding: 0.7rem 0.5rem;
+            text-align: center;
+        }
+        .score-table th {
+            background: #e3eafc;
+            color: #005BAC;
+            font-size: 1.1rem;
+        }
+        .score-table tr:nth-child(even) {
+            background: #f7faff;
+        }
+        .score-table tr:hover {
+            background: #e0f0ff;
+        }
+        .status {
+            font-size: 0.95rem;
+            color: #d2691e;
+            font-weight: 600;
+        }
+        .live {
+            color: #e53935;
+            font-weight: 700;
+        }
+        .finished {
+            color: #888;
+        }
+        .team {
+            font-weight: 600;
+        }
+        .league {
+            font-size: 0.95rem;
+            color: #005BAC;
+        }
+        @media (max-width: 800px) {
+            nav {
+                float: none;
+                display: block;
+                margin-top: 0.5rem;
+            }
+            .scoreboard {
+                padding: 1rem 0.2rem;
+            }
+            .score-table th, .score-table td {
+                padding: 0.5rem 0.2rem;
+            }
+        }
+        footer {
+            background: #222;
+            color: #fff;
+            text-align: center;
+            padding: 1.2rem 0 0.7rem 0;
+            font-size: 0.95rem;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <span class="logo">體育快訊</span>
+            <nav>
+                <a href="test.html">首頁</a>
+                <a href="baseball.html">棒球</a>
+                <a href="basketball.html">籃球</a>
+                <a href="football.html">足球</a>                
+                <a href="#" style="color:#ffd700;">比分</a>
+                <a href="rate.html">即時盤口</a>
+                <a href="live.html">直播</a>
+
+            </nav>
+            <div style="clear:both"></div>
+        </div>
+    </header>
+    <div class="container">
+        <h1>即時比分</h1>
+        <!-- 7m.hk 比分 iframe 區塊（僅顯示賽事表主要區域） -->
+        <div class="iframe-mask-container">
+            <iframe src="https://www.7m.hk/scores/?referer=2" title="7m.hk 即時比分"></iframe>
+        </div>
+        <!-- 原自製比分表 -->
+        <div class="scoreboard">
+            <table class="score-table">
+                <thead>
+                    <tr>
+                        <th>聯盟</th>
+                        <th>時間</th>
+                        <th>主隊</th>
+                        <th>比分</th>
+                        <th>客隊</th>
+                        <th>狀態</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="league">中華職棒</td>
+                        <td>14:00</td>
+                        <td class="team">樂天桃猿</td>
+                        <td><span class="live">3 : 2</span></td>
+                        <td class="team">中信兄弟</td>
+                        <td class="status live">進行中</td>
+                    </tr>
+                    <tr>
+                        <td class="league">NBA</td>
+                        <td>09:30</td>
+                        <td class="team">湖人</td>
+                        <td>98 : 105</td>
+                        <td class="team">勇士</td>
+                        <td class="status finished">已結束</td>
+                    </tr>
+                    <tr>
+                        <td class="league">英超</td>
+                        <td>22:00</td>
+                        <td class="team">曼聯</td>
+                        <td>1 : 1</td>
+                        <td class="team">利物浦</td>
+                        <td class="status">未開賽</td>
+                    </tr>
+                    <tr>
+                        <td class="league">MLB</td>
+                        <td>08:05</td>
+                        <td class="team">洋基</td>
+                        <td>5 : 4</td>
+                        <td class="team">紅襪</td>
+                        <td class="status finished">已結束</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <footer>
+        體育快訊 &copy; 2026 | 聯絡信箱：info@sportsnews.com
+    </footer>
+</body>
+</html>

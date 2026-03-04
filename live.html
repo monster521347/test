@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>體育直播｜體育快訊</title>
+    <meta name="description" content="體育快訊－即時體育直播，棒球、籃球、足球等熱門賽事線上觀看，掌握最新賽事動態。">
+    <meta name="keywords" content="體育直播,線上看,棒球直播,籃球直播,足球直播,WBC,賽事,體育快訊">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .live-section {
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+            padding: 1.5rem 1rem;
+            margin: 2rem 0;
+        }
+        .live-section h2 {
+            color: #d2691e;
+            margin-top: 0;
+        }
+        .live-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            justify-content: center;
+        }
+        .live-card {
+            background: #f7faff;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            padding: 1rem;
+            min-width: 260px;
+            max-width: 340px;
+            flex: 1 1 260px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .live-card h3 {
+            color: #005BAC;
+            margin: 0.5rem 0 0.7rem 0;
+        }
+        .live-card .live-thumb {
+            width: 100%;
+            border-radius: 6px;
+            margin-bottom: 0.7rem;
+        }
+        .wbc-feature {
+            background: #fffbe6;
+            border: 2px solid #ffd700;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.13);
+            border-radius: 12px;
+            padding: 2rem 1rem;
+            margin: 2.5rem auto;
+            max-width: 600px;
+            text-align: center;
+        }
+        .wbc-feature h2 {
+            color: #b8860b;
+            font-size: 2rem;
+        }
+        .wbc-feature iframe {
+            width: 100%;
+            max-width: 520px;
+            height: 300px;
+            border: none;
+            border-radius: 8px;
+            margin-top: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <span class="logo">體育快訊</span>
+            <nav>
+                <a href="test.html">首頁</a>
+                <a href="baseball.html">棒球</a>
+                <a href="basketball.html">籃球</a>
+                <a href="football.html">足球</a>
+                <a href="score.html">比分</a>
+                <a href="rate.html">即時盤口</a>
+                <a href="live.html" style="color:#ffd700;">直播</a>
+            </nav>
+            <div style="clear:both"></div>
+        </div>
+    </header>
+    <div class="container">
+        <div class="wbc-feature">
+            <h2>近期熱門賽事：WBC 世界棒球經典賽</h2>
+            <p>即時直播｜中華隊精彩賽事線上看</p>
+            <!-- 模擬嵌入直播影片，可替換為實際 iframe 來源 -->
+            <iframe src="https://www.youtube.com/embed/1W8Z0UWH6p8" allowfullscreen title="WBC Live"></iframe>
+        </div>
+        <section class="live-section">
+            <h2>棒球直播</h2>
+            <div class="live-list">
+                <div class="live-card">
+                    <img class="live-thumb" src="https://images.unsplash.com/photo-1505843279827-4b2b0c44a0a4?auto=format&fit=crop&w=400&q=80" alt="棒球直播">
+                    <h3>中華職棒 CPBL</h3>
+                    <a href="#" style="color:#005BAC; font-weight:600;">立即觀看</a>
+                </div>
+                <div class="live-card">
+                    <img class="live-thumb" src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=400&q=80" alt="WBC直播">
+                    <h3>WBC 世界棒球經典賽</h3>
+                    <a href="#" style="color:#005BAC; font-weight:600;">立即觀看</a>
+                </div>
+            </div>
+            <!-- 新增今日熱門賽事區塊 -->
+            <div style="margin-top:2rem; background:#f7faff; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.05); padding:1.2rem 1rem; display:flex; justify-content:center;">
+                <table style="border-collapse:collapse; min-width:340px; max-width:520px; width:100%; background:#fff; border-radius:8px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04);">
+                    <caption style="caption-side:top; color:#d2691e; font-size:1.2rem; font-weight:700; margin-bottom:0.7rem;">今日熱門賽事</caption>
+                    <thead>
+                        <tr style="background:#e3eafc; color:#005BAC;">
+                            <th style="padding:0.7rem 1rem; text-align:center;">賽事</th>
+                            <th style="padding:0.7rem 1rem; text-align:center;">時間</th>
+                            <th style="padding:0.7rem 1rem; text-align:center;">直播連結</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="padding:0.7rem 1rem; text-align:center;">樂天桃猿 vs 中信兄弟</td>
+                            <td style="padding:0.7rem 1rem; text-align:center;">18:35</td>
+                            <td style="padding:0.7rem 1rem; text-align:center;"><a href="https://www.youtube.com/watch?v=EXAMPLE1" target="_blank" style="color:#005BAC; font-size:0.98em;">直播連結</a></td>
+                        </tr>
+                        <tr>
+                            <td style="padding:0.7rem 1rem; text-align:center;">統一獅 vs 富邦悍將</td>
+                            <td style="padding:0.7rem 1rem; text-align:center;">17:05</td>
+                            <td style="padding:0.7rem 1rem; text-align:center;"><a href="https://www.youtube.com/watch?v=EXAMPLE2" target="_blank" style="color:#005BAC; font-size:0.98em;">直播連結</a></td>
+                        </tr>
+                        <tr>
+                            <td style="padding:0.7rem 1rem; text-align:center;">WBC 中華隊 vs 日本隊</td>
+                            <td style="padding:0.7rem 1rem; text-align:center;">19:00</td>
+                            <td style="padding:0.7rem 1rem; text-align:center;"><a href="https://www.youtube.com/watch?v=1W8Z0UWH6p8" target="_blank" style="color:#005BAC; font-size:0.98em;">直播連結</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        <section class="live-section">
+            <h2>籃球直播</h2>
+            <div class="live-list">
+                <div class="live-card">
+                    <img class="live-thumb" src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=400&q=80" alt="NBA直播">
+                    <h3>NBA 季後賽</h3>
+                    <a href="#" style="color:#005BAC; font-weight:600;">立即觀看</a>
+                </div>
+                <div class="live-card">
+                    <img class="live-thumb" src="https://images.unsplash.com/photo-1505843279827-4b2b0c44a0a4?auto=format&fit=crop&w=400&q=80" alt="SBL直播">
+                    <h3>SBL 超級籃球聯賽</h3>
+                    <a href="#" style="color:#005BAC; font-weight:600;">立即觀看</a>
+                </div>
+            </div>
+            <div style="margin-top:2rem; background:#f7faff; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.05); padding:1.2rem 1rem; display:flex; justify-content:center;">
+                <table style="border-collapse:collapse; min-width:340px; max-width:520px; width:100%; background:#fff; border-radius:8px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04);">
+                    <caption style="caption-side:top; color:#d2691e; font-size:1.2rem; font-weight:700; margin-bottom:0.7rem;">今日熱門賽事</caption>
+                    <thead>
+                        <tr style="background:#e3eafc; color:#005BAC;">
+                            <th style="padding:0.7rem 1rem; text-align:center;">賽事</th>
+                            <th style="padding:0.7rem 1rem; text-align:center;">時間</th>
+                            <th style="padding:0.7rem 1rem; text-align:center;">直播連結</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="padding:0.7rem 1rem; text-align:center;">湖人 vs 勇士</td>
+                            <td style="padding:0.7rem 1rem; text-align:center;">09:30</td>
+                            <td style="padding:0.7rem 1rem; text-align:center;"><a href="https://www.youtube.com/watch?v=NBA1" target="_blank" style="color:#005BAC; font-size:0.98em;">直播連結</a></td>
+                        </tr>
+                        <tr>
+                            <td style="padding:0.7rem 1rem; text-align:center;">公牛 vs 塞爾提克</td>
+                            <td style="padding:0.7rem 1rem; text-align:center;">08:00</td>
+                            <td style="padding:0.7rem 1rem; text-align:center;"><a href="https://www.youtube.com/watch?v=NBA2" target="_blank" style="color:#005BAC; font-size:0.98em;">直播連結</a></td>
+                        </tr>
+                        <tr>
+                            <td style="padding:0.7rem 1rem; text-align:center;">PLG 季後賽</td>
+                            <td style="padding:0.7rem 1rem; text-align:center;">19:00</td>
+                            <td style="padding:0.7rem 1rem; text-align:center;"><a href="https://www.youtube.com/watch?v=PLG1" target="_blank" style="color:#005BAC; font-size:0.98em;">直播連結</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        <section class="live-section">
+            <h2>足球直播</h2>
+            <div class="live-list">
+                <div class="live-card">
+                    <img class="live-thumb" src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=400&q=80" alt="英超直播">
+                    <h3>英超聯賽</h3>
+                    <a href="#" style="color:#005BAC; font-weight:600;">立即觀看</a>
+                </div>
+                <div class="live-card">
+                    <img class="live-thumb" src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=400&q=80" alt="中華男足直播">
+                    <h3>中華男足國際賽</h3>
+                    <a href="#" style="color:#005BAC; font-weight:600;">立即觀看</a>
+                </div>
+            </div>
+            <div style="margin-top:2rem; background:#f7faff; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.05); padding:1.2rem 1rem; display:flex; justify-content:center;">
+                <table style="border-collapse:collapse; min-width:340px; max-width:520px; width:100%; background:#fff; border-radius:8px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04);">
+                    <caption style="caption-side:top; color:#d2691e; font-size:1.2rem; font-weight:700; margin-bottom:0.7rem;">今日熱門賽事</caption>
+                    <thead>
+                        <tr style="background:#e3eafc; color:#005BAC;">
+                            <th style="padding:0.7rem 1rem; text-align:center;">賽事</th>
+                            <th style="padding:0.7rem 1rem; text-align:center;">時間</th>
+                            <th style="padding:0.7rem 1rem; text-align:center;">直播連結</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="padding:0.7rem 1rem; text-align:center;">曼聯 vs 利物浦</td>
+                            <td style="padding:0.7rem 1rem; text-align:center;">22:00</td>
+                            <td style="padding:0.7rem 1rem; text-align:center;"><a href="https://www.youtube.com/watch?v=EPL1" target="_blank" style="color:#005BAC; font-size:0.98em;">直播連結</a></td>
+                        </tr>
+                        <tr>
+                            <td style="padding:0.7rem 1rem; text-align:center;">巴塞隆納 vs 皇家馬德里</td>
+                            <td style="padding:0.7rem 1rem; text-align:center;">03:00</td>
+                            <td style="padding:0.7rem 1rem; text-align:center;"><a href="https://www.youtube.com/watch?v=LALIGA1" target="_blank" style="color:#005BAC; font-size:0.98em;">直播連結</a></td>
+                        </tr>
+                        <tr>
+                            <td style="padding:0.7rem 1rem; text-align:center;">亞洲盃 台灣 vs 韓國</td>
+                            <td style="padding:0.7rem 1rem; text-align:center;">20:00</td>
+                            <td style="padding:0.7rem 1rem; text-align:center;"><a href="https://www.youtube.com/watch?v=ASIAN1" target="_blank" style="color:#005BAC; font-size:0.98em;">直播連結</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+    <footer style="background:#222; color:#fff; text-align:center; padding:1.2rem 0 0.7rem 0; font-size:0.95rem; margin-top:2rem;">
+        體育快訊 &copy; 2026 | 聯絡信箱：info@sportsnews.com
+    </footer>
+</body>
+</html>
